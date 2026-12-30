@@ -1,0 +1,27 @@
+[package]
+name = "scan-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json = "1"
+image.workspace = true
+imageproc.workspace = true
+rayon.workspace = true
+lopdf.workspace = true
+flate2.workspace = true
+hayro.workspace = true
+kamadak-exif.workspace = true
+png.workspace = true
+fax = "0.2"
+oar-ocr = { version = "0.11.1", features = ["auto-download"] }
+oar-ocr-core = "=0.11.1"
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "ndarray"] }
+ndarray = "0.17"
+
+[dev-dependencies]
+tempfile.workspace = true
+

@@ -1,0 +1,15 @@
+[package]
+name = "scan-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+scan-core = { path = "../scan-core" }
+anyhow.workspace = true
+image.workspace = true
+gpui.workspace = true
+futures-lite.workspace = true
+env_logger.workspace = true
+smallvec.workspace = true
+

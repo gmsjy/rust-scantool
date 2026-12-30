@@ -1,0 +1,11 @@
+/target
+target/
+*.part
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+models/
